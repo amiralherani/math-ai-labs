@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code or the book, please cite the book."
+title: "Mathematics of Artificial Intelligence and Modern Models — companion code"
+authors:
+  - family-names: "Al-Herani"
+    given-names: "Amir"
+repository-code: "https://github.com/amiralherani/math-ai-labs"
+url: "https://amiralherani.github.io/math-ai-labs/"
+preferred-citation:
+  type: book
+  title: "Mathematics of Artificial Intelligence and Modern Models"
+  authors:
+    - family-names: "Al-Herani"
+      given-names: "Amir"
+  publisher:
+    name: "Dar Al-Jundi for Publishing and Distribution"
+    city: "Jerusalem"
+  year: 2026
+  isbn: "978-9950-8611-2-1"
+  languages: ["ar", "en"]
