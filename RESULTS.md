@@ -16,9 +16,9 @@
 | P5-51.9 | 51.9 | Path probabilities A,EOS and B,EOS | 0.18, 0.36 | 0.18, 0.36 | OK |
 | P5-51.50-6 | 51.50 | Top-k with k=2 | 0.625, 0.375 | 0.625, 0.375 | OK |
 | P5-51.50-7 | 51.50 | Top-p with p=0.9 | 0.526, 0.316, 0.158 | 0.526316, 0.315789, 0.157895 | OK |
-| P5-52.13 | 52.13 | KV store from three to four positions | 48, 64 | 48, 64 | OK |
+| P5-52.12 | 52.12 | KV store from three to four positions | 48, 64 | 48, 64 | OK |
 | P5-52.15 | 52.15 | KV memory at 32K: MHA, GQA-8, MQA | 16, 4, 0.5 | 16, 4, 0.5 | OK |
-| P5-55.17 | 55.17 | Bradley-Terry preference at a gap of 1.5 | 0.818 | 0.817574 | OK |
+| P5-55.18 | 55.18 | Bradley-Terry preference at a gap of 1.5 | 0.818 | 0.817574 | OK |
 | P5-54.45 | 54.45 | TD error at a true end and at truncation | 0.6, 1.32 | 0.6, 1.32 | OK |
 | P5-53.50 | 53.50 | Semantic entropy for groups 4,1,1 | 0.8676 | 0.867563 | OK |
 | P5-50.10 | 50.10 | Loss floor for balanced ambiguity and perplexity | 0.693, 2 | 0.693147, 2 | OK |

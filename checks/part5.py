@@ -16,13 +16,13 @@ def run():
     topp = [x / sum(keep) for x in keep]
     check('P5-51.50-7', '51.50', 'Top-p مع p=0.9', 'Top-p with p=0.9', [0.526, 0.316, 0.158], topp, 6e-4)
     per_pos = 2 * 2 * 2 * 2
-    check('P5-52.13', '52.13', 'مخزون KV من ثلاثة مواضع إلى أربعة', 'KV store from three to four positions',
+    check('P5-52.12', '52.12', 'مخزون KV من ثلاثة مواضع إلى أربعة', 'KV store from three to four positions',
           [48, 64], [3 * per_pos, 4 * per_pos], 0)
     gib = lambda hkv: 2 * 1 * 32 * 32768 * hkv * 128 * 2 / 2**30
     check('P5-52.15', '52.15', 'ذاكرة KV عند 32K: MHA وGQA-8 وMQA', 'KV memory at 32K: MHA, GQA-8, MQA',
           [16.0, 4.0, 0.5], [gib(32), gib(8), gib(1)], 1e-9)
     sig = 1 / (1 + math.exp(-1.5))
-    check('P5-55.17', '55.17', 'تفضيل Bradley–Terry عند فرق 1.5', 'Bradley-Terry preference at a gap of 1.5',
+    check('P5-55.18', '55.18', 'تفضيل Bradley–Terry عند فرق 1.5', 'Bradley-Terry preference at a gap of 1.5',
           0.818, sig, 6e-4)
     r, v, v2, g = 1.0, 0.4, 0.8, 0.9
     check('P5-54.45', '54.45', 'خطأ TD في نهاية حقيقية وعند قطع العينة', 'TD error at a true end and at truncation',

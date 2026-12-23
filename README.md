@@ -16,11 +16,11 @@
 
 | الغلاف | الجزء | الفصول | الصفحات |
 |---|---|---|---|
-| <img src="docs/assets/covers/part1.jpg" width="70"> | **الجزء الأول** — الأساس العددي واللغة الرياضية والجبر الخطي | 1–9 | 416 |
-| <img src="docs/assets/covers/part2.jpg" width="70"> | **الجزء الثاني** — الاحتمال والإحصاء ونظرية المعلومات والمشتقات والتدريب العملي | 10–19 | 443 |
-| <img src="docs/assets/covers/part3.jpg" width="70"> | **الجزء الثالث** — الطيف والتحسين والتعميم وبناء الشبكات | 20–30 | 441 |
-| <img src="docs/assets/covers/part4.jpg" width="70"> | **الجزء الرابع** — الرؤية والتسلسل والانتباه ومعمارية المحوّل | 31–48 | 525 |
-| <img src="docs/assets/covers/part5.jpg" width="70"> | **الجزء الخامس** — النماذج اللغوية الكبيرة: التدريب والمحاذاة والاسترجاع والسلامة | 49–61 | 452 |
+| <img src="docs/assets/covers/part1.jpg" width="70"> | **الجزء الأول** — الأساس العددي واللغة الرياضية والجبر الخطي | 1–9 | 448 |
+| <img src="docs/assets/covers/part2.jpg" width="70"> | **الجزء الثاني** — الاحتمال والإحصاء ونظرية المعلومات والمشتقات والتدريب العملي | 10–19 | 467 |
+| <img src="docs/assets/covers/part3.jpg" width="70"> | **الجزء الثالث** — الطيف والتحسين والتعميم وبناء الشبكات | 20–30 | 461 |
+| <img src="docs/assets/covers/part4.jpg" width="70"> | **الجزء الرابع** — الرؤية والتسلسل والانتباه ومعمارية المحوّل | 31–48 | 556 |
+| <img src="docs/assets/covers/part5.jpg" width="70"> | **الجزء الخامس** — النماذج اللغوية الكبيرة: التدريب والمحاذاة والاسترجاع والسلامة | 49–61 | 482 |
 
 ## ما في المستودع
 
@@ -52,11 +52,11 @@ python run_all.py
 
 | Cover | Part | Chapters | Pages (English edition) |
 |---|---|---|---|
-| <img src="docs/assets/covers/part1_en.jpg" width="70"> | **Part One** — Numerical Foundations, Mathematical Language, and Linear Algebra | 1–9 | 481 |
-| <img src="docs/assets/covers/part2_en.jpg" width="70"> | **Part Two** — Probability, Statistics, Information Theory, Derivatives, and Practical Training | 10–19 | 500 |
-| <img src="docs/assets/covers/part3_en.jpg" width="70"> | **Part Three** — Spectra, Optimization, Generalization, and Network Construction | 20–30 | 506 |
-| <img src="docs/assets/covers/part4_en.jpg" width="70"> | **Part Four** — Vision, Sequences, Attention, and the Transformer Architecture | 31–48 | 594 |
-| <img src="docs/assets/covers/part5_en.jpg" width="70"> | **Part Five** — Large Language Models: Training, Alignment, Retrieval, and Safety | 49–61 | 514 |
+| <img src="docs/assets/covers/part1_en.jpg" width="70"> | **Part One** — Numerical Foundations, Mathematical Language, and Linear Algebra | 1–9 | 516 |
+| <img src="docs/assets/covers/part2_en.jpg" width="70"> | **Part Two** — Probability, Statistics, Information Theory, Derivatives, and Practical Training | 10–19 | 525 |
+| <img src="docs/assets/covers/part3_en.jpg" width="70"> | **Part Three** — Spectra, Optimization, Generalization, and Network Construction | 20–30 | 528 |
+| <img src="docs/assets/covers/part4_en.jpg" width="70"> | **Part Four** — Vision, Sequences, Attention, and the Transformer Architecture | 31–48 | 624 |
+| <img src="docs/assets/covers/part5_en.jpg" width="70"> | **Part Five** — Large Language Models: Training, Alignment, Retrieval, and Safety | 49–61 | 543 |
 
 At the front of every part, a section called "Companion Labs" carries a QR code that leads here. This repository lets readers recompute a number of the values printed in the book:
 
